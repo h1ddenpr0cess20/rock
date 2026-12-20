@@ -15,6 +15,7 @@ Both `npm run dev` and `npm start` read `.env`.
 | `CONNECTORS` | — | Agents Rock may hand work to: `openclaw`. Off unless named. See [connectors](connectors.md). |
 | `PORT` | `5173` | |
 | `HOST` | `127.0.0.1` | Which interface to bind. This machine only unless you say otherwise, or `npm start` is serving TLS. |
+| `ALLOWED_HOSTS` | — | Comma-separated names this server may be reached by besides `localhost` and IP addresses |
 | `SSL_KEY`, `SSL_CERT` | — | Paths to a real certificate; `npm start` then serves HTTPS |
 
 ## On a phone
